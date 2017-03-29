@@ -11,9 +11,19 @@ Alle Intel Prozessoren mit einer Bezeichnung 7xxx sind für Windows 10 optimiert
 
 ## i5 Prozesor
 Ein Core i5 Prozessor arbeitet mit 4 Cores und einer Taktrate von bis zu 3.5 GHz, je nach Wahl des Prozessormodells.
+* Intel Core i5 7600K, 3.8 GHz
+* Intel Core i5 7500, 3.4 GHz
+
 
 ## i7 Prozessor
 in Core i7 Prozessor arbeitet mit Hyperthreading, das heisst der PC erkennt 4 physische und 4 virtuelle Cores und arbeitet mit 8 Cores parallel, dies bei einer Taktrate von bis zu 4.2 GHz. Zudem eignet sich ein Core i7 Prozessor für anspruchsvolle Gamer. 
+* Intel Core i7 6800K, 3.4 GHz
+* Intel Core i7 7700K, 4.2 GHz
+* Intel Core i7 6900K, 4.2 GHz
+* Intel Core i7 7700K, 4.7 GHz
+* Intel Core i7 E
+
+
 
 ## i7 E Prozessor
 Ein Core i7 E Prozessor verfügt über 6, 8 oder 10 Cores und weist eine Taktrate von bis zu 3.7 GHz auf. Ein Core i7 E Prozessor arbeitet ebenfalls mit Hyperthreading. Die Core i7 E Prozessoren sind die aktuell leistungsfähigsten Desktop Prozessoren und haben einen entsprechend hohen Preis.
