@@ -1,7 +1,9 @@
 Empfehlenswert ist ein Core i7 oder Core i7 E Prozessor mit einer Grafikkarte der oberen Leistungsklasse, mindestens einer GTX960, einer AMD R9-380 Grafikkarte oder besser. Auch bei Gamer-Computern ist eine Solid State Disk von Vorteil. Zudem sollte mindestens 8 GB Arbeitsspeicher eingesetzt werden, wenn anspruchsvolle Games flüssig laufen sollen.
 
-# Prozessor
+http://www.pcmag.com/article2/0,2817,2393552,00.asp
 http://www.brentford.com/downloads/dl/file/id/18/product/0/e_book_10_schritte_zum_passenden_pc.pdf
+
+# Prozessor
 ## Prozessoren
 * Syklake
 * Kaby Lake
