@@ -16,4 +16,7 @@
 * dvd-rw
 ## Netzteil
 * Leise (Silent) Netzteil
+## Soundkarte
+* Guter Sound
+
 
