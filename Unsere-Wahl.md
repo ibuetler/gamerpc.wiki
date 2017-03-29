@@ -7,5 +7,7 @@
 * blu
 ## Harddisk
 * gug
+## Motherboard
+* gi
 ## Gehäuse
 * gag
