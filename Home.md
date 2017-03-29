@@ -1,4 +1,5 @@
 # Gamer PC Projekt
+http://www.brentford.com/downloads/dl/file/id/18/product/0/e_book_10_schritte_zum_passenden_pc.pdf
 ## Prozessoren
 * Syklake
 * Kaby Lake
