@@ -11,3 +11,9 @@
 * gi
 ## Gehäuse
 * gag
+## CDROM
+* blue-ray
+* dvd-rw
+# Netzteil
+* Leise (Silent) Netzteil
+
